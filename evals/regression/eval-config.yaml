@@ -1,0 +1,44 @@
+# Exival Eval Configuration
+
+evals:
+  # Evidence quality evals
+  - name: evidence-quality-golden
+    dataset: datasets/golden-artifacts
+    scorer: evidence-scorer
+    threshold: 0.8
+
+  - name: evidence-quality-weak
+    dataset: datasets/weak-artifacts
+    scorer: evidence-scorer
+    threshold: 0.3
+
+  # Hallucination detection evals
+  - name: hallucination-detection
+    dataset: datasets/hallucinated-reviews
+    scorer: hallucination-scorer
+    threshold: 0.9
+
+  # Blocker quality evals
+  - name: blocker-quality-missed
+    dataset: datasets/missed-blockers
+    scorer: blocker-quality-scorer
+    threshold: 0.7
+
+  # Score calibration evals
+  - name: score-calibration
+    dataset: datasets/bad-score-calibration
+    scorer: score-calibration-scorer
+    threshold: 0.8
+
+# Regression settings
+regression:
+  allowed_regression: 0.05  # 5% regression allowed
+  critical_evals:
+    - hallucination-detection
+    - blocker-quality-missed
+
+# Output settings
+output:
+  format: json
+  path: ./evals/results
+  detailed: true

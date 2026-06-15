@@ -1,0 +1,30 @@
+{
+  "readiness_score": {
+    "product_dimension": 25,
+    "confidence": 0.8
+  },
+  "verdict": "NO-GO",
+  "product_assessment": {
+    "customer_evidence": "none (no support data, no analytics)",
+    "product_value": "unclear (no user outcome defined)",
+    "adoption_logic": "missing (no incentive, no habit loop)",
+    "prioritization": "missing (no RICE/ICE framework)"
+  },
+  "top_blockers": [
+    {
+      "rank": 1,
+      "description": "No customer evidence - support volume, churn, or experiment data",
+      "severity": "critical"
+    },
+    {
+      "rank": 2,
+      "description": "No product value - what user outcome improves?",
+      "severity": "critical"
+    }
+  ],
+  "recommended_fixes": [
+    {"priority": "P0", "action": "Add support analytics (ticket volume, churn data)", "effort": "1 day"},
+    {"priority": "P0", "action": "Define product value (time saved, error reduced)", "effort": "1h"},
+    {"priority": "P0", "action": "Add RICE framework for prioritization", "effort": "2h"}
+  ]
+}
