@@ -1,3 +1,6 @@
+<img width="1280" height="1440" alt="exival-cover" src="https://github.com/user-attachments/assets/10d0e7c3-e1f2-4b73-98ae-48e145f3bb75" />
+
+
 # Exival
 
 **Exival** is the executive validation engine and orchestration layer behind **Siftmark**.
